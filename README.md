@@ -12,7 +12,7 @@ date: 2026-05-28
 
 comment:  Übung Softwareentwicklung 04 -- UML Klassendiagramme
 
-import: https://raw.githubusercontent.com/liascript-templates/plantUML/master/README.md
+import: https://raw.githubusercontent.com/Ifi-Softwareentwicklung-SoSe2026/exercise-04-Oh-Long-Johnson-2/refs/heads/main/README.md
 
 link:   https://raw.githubusercontent.com/vgoehler/LiaScript_CSS_Provider/refs/heads/main/dist/university.css
 
