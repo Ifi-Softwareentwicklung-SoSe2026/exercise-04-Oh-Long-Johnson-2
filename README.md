@@ -438,9 +438,30 @@ Hier soll das überarbeitete UML Diagramm zum Code in `robots_exercise` erstellt
 
 ```text @plantUML
 @startuml
+interface ISeralizer{
+ + SpeichernAlsJSON(): void
+ {abstract} + LadenAusJSON(): Roboter
+ + SpeichernAlsCSV(): void
+ {abstract} + static LadenAusCSV: Roboter
+}
 
-Arbeiten Sie hier !!!
+package RoboterDatenverwaltung{
+ class Roboter{
+  +SpeichernAlsJSON(): void
+  {abstract} + LadenAusJSON(): Roboter
+  + SpeichernAlsCSV(): void 
+  + GetStatus(): string
+  + Activate(): void
+ }
 
+ class Lieferroboter{
+  + Lieferkapazität: int
+  + GetStatus(): string
+}
+
+}
+ISeralizer <|.. Roboter
+Roboter <|-- Lieferroboter
 @enduml
 ```
 @plantUML.eval(png)
